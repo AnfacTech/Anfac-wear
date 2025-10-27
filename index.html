@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anfac Wear</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            overflow-x: hidden;
+        }
+        
+        
+        .navbar {
+            display: flex;
+            justify-content:space-between;
+            background: rgba(10, 25, 47, 0.8);
+            padding: 15px 0;
+            backdrop-filter: blur(10px);
+            position: relative;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+        }
+        .navbar ul li {
+            margin: 0 15px;
+        }
+        .navbar a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .search-bar {
+            display: flex;
+            align-items: center;
+            margin: 10px auto;
+            width: 50%;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            outline: none;
+        }
+        .search-bar button {
+            background: #2f6ce7;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+        .category-filters {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .category-filters button {
+            background: #1e41ef;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .slider {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+        .slides {
+            display: flex;
+            width: 300%;
+            animation: slide 9s infinite;
+        }
+        .slides img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        body {
+    background-color: #082069;
+    background: linear-gradient(45deg, #100339, #040737); 
+    color:white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.6); /* Neon glowing effect around the background */
+}
+
+        
+
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            33% { transform: translateX(-100%); }
+            66% { transform: translateX(-200%); }
+            100% { transform: translateX(0); }
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .product-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin: 15px;
+            transition: transform 0.3s;
+            animation: fadeInUp 1s ease-in-out;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+        .product-card img {
+            width: 200px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .product-card img:hover {
+            transform: rotate(5deg);
+        }
+        .add-to-cart {
+            background: #1815c4;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .add-to-cart:hover {
+            background: #e65c00;
+        }
+        
+.contact { background: #040737; color: #fcfdff; padding: 50px; text-align: center; }
+
+.contact a { color: #00A8E8; text-decoration: none; font-size: 1.2em; }
+/* General styling */
+#about-us {
+    padding: 60px 20px;
+    background-color: #f8f8f8;
+}
+
+.about-container {
+    display: flex;
+    
+    flex-direction: column;
+    gap: 50px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 1s ease-in-out;
+}
+
+.about-item img {
+    width: 45%;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-item .text {
+    width: 50%;
+}
+
+.about-item h2 {
+    font-size: 24px;
+    color: #333;
+}
+
+.about-item p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Animation for left and right appearance */
+.fade-in-left {
+    opacity: 0;
+    transform: translateX(-50px);
+}
+
+.fade-in-right {
+    opacity: 0;
+    transform: translateX(50px);
+}
+
+.show {
+    opacity: 1 !important;
+    transform: translateX(0) !important;
+}
+    </style>
+    
+</head>
+<body>
+    <nav class="navbar">
+        <h1 class="logo">Anfac wear</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="shop.html">shop</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    
+
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search for products...">
+            <button>Search</button>
+            </div>
+            <header class="hero" id="home">
+                <h1>Welcome to Anfac Wear – Your Fashion Journey Starts Here!</h1>
+                <p>Browse our exclusive collection of shoes, apparel, and accessories to find the perfect style for any occasion. Join the Anfac Wear family and redefine your wardrobe today!</p>
+            </header>
+            
+            
+          
+    
+
+
+
+<div class="slider">
+    <div class="slides">
+        <img src="slider1.jpg.jpeg" alt="Fashion Collection">
+        <img src="slider2.jpg.jpeg" alt="Trendy Shoes">
+        <img src="slider3.jpg.jpeg" alt="Luxury Bags">
+        <img src="slider4.jpg.jpeg" alt="Fashion collection">
+        <img src="slider5.jpg.jpeg" alt="Trendy shoes">
+        <img src="slider6.jpg.jpeg" alt="Luxury bags">
+        <img src="slider7.jpg.jpeg" alt="Luxury shoes">
+    </div>
+
+
+
+</div>
+<div class="category-filters">
+    <button onclick="filterCategory('shoes')">Shoes</button>
+    <button onclick="filterCategory('clothing')">Clothes</button>
+    <button onclick="filterCategory('bags')">Bags</button>
+</div>
+ <h1>NEW ARRIVALS!</h1>
+<section class="products">
+    <div class="product-card" data-category="shoes">
+        <img src="shoe5.jpg.jpeg" alt="Shoes">
+        <h2>Stylish Shoes</h2>
+        <p class="price">$400.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    
+    <div class="product-card" data-category="shoes">
+        <img src="shoe3.jpg.jpeg" alt="Shoes">
+        <h2>Stylish Shoes</h2>
+        <p class="price">$60.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-card" data-category="clothing">
+        <img src="clothing4.jpg.jpeg" alt="Clothing">
+        <h2>Trendy Hoodie</h2>
+        <p class="price">$500.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-card" data-category="clothing">
+        <img src="clothing2.jpg.jpeg" alt="Clothing">
+        <h2>Luxury</h2>
+        <p class="price">$350.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    
+    <div class="product-card" data-category="bags">
+        <img src="bag1.jpg.jpeg" alt="Bag">
+        <h2>Leather Bag</h2>
+        <p class="price">$59.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-card" data-category="bags">
+        <img src="bag5.jpg.jpeg" alt="Bag">
+        <h2>Luxury Bag</h2>
+        <p class="price">$65.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    
+</section>
+
+
+
+<section id="about-us">
+    <div class="about-container">
+        <h1 style="color: #040737;">ABOUT US</h1>
+        <div class="about-item fade-in-left">
+            <img src="clothing4.jpg.jpeg" alt="Anfac Wear Clothing">
+            <div class="text">
+                <h2>Premium Quality Clothing</h2>
+                <p>At Anfac Wear, we offer a stylish collection of high-quality clothing that blends comfort and fashion. Our hoodies and jackets are designed to keep you warm and looking trendy, whether you are out for an adventure or simply relaxing.</p>
+            </div>
+        </div>
+
+        <div class="about-item fade-in-right">
+            <div class="text">
+                <h2>Top-Notch Footwear</h2>
+                <p>Step into comfort with our premium footwear collection. From sporty sneakers to classic leather shoes, Anfac Wear provides durable and stylish options for every occasion, ensuring you walk with confidence.</p>
+            </div>
+            <img src="shoe5.jpg.jpeg" alt="Anfac Wear Shoes">
+        </div>
+
+        <div class="about-item fade-in-left">
+            <img src="bag3.jpg.jpeg" alt="Anfac Wear Bags">
+            <div class="text">
+                <h2>Elegant & Practical Bags</h2>
+                <p>Carry your essentials in style with our range of handbags, backpacks, and messenger bags. Designed for both fashion and functionality, our bags suit professionals, travelers, and everyday users alike.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<script>
+// JavaScript to trigger animations on scroll
+document.addEventListener("DOMContentLoaded", function() {
+    const aboutItems = document.querySelectorAll(".about-item");
+
+    function checkScroll() {
+        aboutItems.forEach((item) => {
+            const rect = item.getBoundingClientRect();
+            if (rect.top < window.innerHeight - 100) {
+                item.classList.add("show");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", checkScroll);
+    checkScroll(); // Run on load in case items are already in view
+});
+</script>
+<footer class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@anfacwear.com</p>
+    <p>Phone: +123 456 789</p>
+   
+</footer>
+
+
+<script>
+    function filterCategory(category) {
+        let products = document.querySelectorAll('.product-card');
+        products.forEach(product => {
+            if (product.getAttribute('data-category') === category || category === 'all') {
+                product.style.display = 'block';
+            } else {
+                product.style.display = 'none';
+            }
+        });
+    }
+    
+    let slides = document.querySelectorAll('.slide');
+    let index = 0;
+    function nextSlide() {
+        slides[index].classList.remove('active');
+        index = (index + 1) % slides.length;
+        slides[index].classList.add('active');
+    }
+    setInterval(nextSlide, 3000);
+
+
+</script>
+
+</body>
+</html>
